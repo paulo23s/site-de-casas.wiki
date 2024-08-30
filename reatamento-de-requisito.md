@@ -1,7 +1,13 @@
 | id | descrição | estrada | saída | pré-condições |
 | --- | --- | --- | --- | --- |
-|FR-01 | cadastro de usuario | 
-| git diff | Show file differences that haven't been staged |
+|FUNCIONAIS 1 | imagem das moradias | nome, email,senha | conta de usuário criada | deve estar sempre ativo |
+|FUNCIONAIS 2 | barra pesquisas  | preços das moradia | os locais bairro | tamanho das cassas  |
+
+
+
+
+
+
 
 
    
